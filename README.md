@@ -1,5 +1,7 @@
 # Synology NAS Migration Playbook
 
+[Migration-at-a-glance and lab checklist](docs/migration-at-a-glance.md)
+
 A safety-first reference for reorganizing a Synology NAS while preserving media services, download-client state, container configuration, and a credible rollback path.
 
 This repository is a generalized playbook, not an export of a particular NAS. It contains no operational report tree, torrent inventory, credentials, application databases, recovery archives, or private infrastructure map.
